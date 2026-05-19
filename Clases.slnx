@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Clases.DAL/Clases.DAL.csproj" />
+  <Project Path="Clases.DLL/Clases.BLL.csproj" />
+  <Project Path="Clases/Clases.csproj" />
+</Solution>
